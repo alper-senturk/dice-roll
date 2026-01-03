@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Gordinot's Adventure</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body>
+    <div id="dice-box"></div>
+
+    <div class="container">
+        
+        <div class="header-row">
+            <h1>Gordinot's Dice</h1>
+            <div class="theme-wrapper">
+                <select id="theme-select">
+                    <option value="fire">🔥 Fire</option>
+                    <option value="frost">❄️ Frost</option>
+                    <option value="wind">💨 Wind</option>
+                    <option value="earth">🪨 Earth</option>
+                    <option value="electro">⚡ Electrocute</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="result-box">
+            <span id="result-display">0</span>
+            <div id="breakdown-display">Ready for Adventure...</div>
+        </div>
+
+        <div id="staging-area">Select your arsenal...</div>
+
+        <div class="dice-grid">
+            <button class="die-btn" data-sides="4">d4</button>
+            <button class="die-btn" data-sides="6">d6</button>
+            <button class="die-btn" data-sides="8">d8</button>
+            <button class="die-btn" data-sides="10">d10</button>
+            <button class="die-btn" data-sides="12">d12</button>
+            <button class="die-btn" data-sides="20">d20</button>
+            <button class="die-btn" data-sides="100">d100</button>
+        </div>
+
+        <div class="controls">
+            <button id="roll-btn">ROLL!</button>
+            <button class="clear-btn">Clear</button>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

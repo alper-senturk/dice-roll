@@ -1,0 +1,16 @@
+{
+    "name": "Gordinot's Dice",
+    "short_name": "Dice Roller",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#1a1a1a",
+    "theme_color": "#301934",
+    "orientation": "portrait",
+    "icons": [
+      {
+        "src": "https://cdn-icons-png.flaticon.com/512/2071/2071371.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  }
